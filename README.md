@@ -1,16 +1,33 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Alaka Mubarak Opeyemi
 =============================================================================================================================================
 
-Full Stack Developer
---------------------
+# Hi, I'm Mubarak Alaka 👋
 
-Hello, this is Alaka Mubarak Opeyemi I'm a passionate Fullstack Developer living in Ibadan, Nigeria. I've done a lot of projects with multiple web technologies. I love being part of a solution-driven tech community. I love to teach others about web development. I love open-source development and I build things on my GitHub profile (here). I am a personal developer using JavaScript and Node.Js for back-end development and engineering.
+### Backend Software Engineer | Node.js | JavaScript
 
-* 🌍  I'm based in Oyo State, Nigeria.
-* 🖥️  See my portfolio at [My Portfolio](http://mab-rook.github.io/portfolio/)
-* ✉️  You can contact me at [mubarakmahmunalaka@gmail.com](mailto:mubarakmahmunalaka@gmail.com)
-* 🧠  I'm learning Node.js
-* 🤝  I'm open to collaborating on any stack project involving Node.js
+I build backend applications, REST APIs, and software systems that solve practical problems.
+
+I'm particularly interested in backend engineering, database design, system architecture, and building reliable server-side applications.
+
+### Technologies & Tools
+
+- **Languages:** JavaScript, Python, PHP, SQL
+- **Backend:** Node.js, Express.js
+- **Databases:** MongoDB, MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Postman, Redis, BullMQ
+- **Concepts:** REST APIs, Authentication, WebSockets, Payment Integration
+
+### Selected Projects
+
+- **Blueprint Node CLI:** A Node.js backend project scaffolding tool.
+- **E-commerce API:** Backend application with authentication, cart, orders, and payment integration.
+- **Job Queue System:** Background job processing using Redis and BullMQ.
+- **WebSocket Chat Application:** Real-time communication application.
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/alaka-mubarak-19364b213/
+- Email: mubarakmahmunalaka@gmail.com
 
 ### Skills
 
